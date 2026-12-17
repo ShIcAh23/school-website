@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evergreen International School</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #10264b;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #f5c75e;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 14px;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #10264b, #24558a);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 28px;
+        }
+
+        .hero a {
+            background: #f5c75e;
+            color: #10264b;
+            padding: 13px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 65px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #10264b;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            width: 250px;
+            box-shadow: 0 3px 12px #00000012;
+        }
+
+        .card h3 {
+            color: #24558a;
+            margin-bottom: 12px;
+        }
+
+        #contact {
+            background: #e8edf5;
+        }
+
+        footer {
+            background: #10264b;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Evergreen School</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#academics">Academics</a>
+            <a href="#events">Events</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <h1>Welcome to Evergreen International School</h1>
+        <p>Inspiring young minds. Building bright futures.</p>
+        <a href="#about">Discover Our School</a>
+    </div>
+
+    <section id="about">
+        <h2>About Our School</h2>
+        <p>We believe every student has the ability to learn, grow and achieve great things.</p>
+    </section>
+
+    <section id="academics">
+        <h2>Our Academics</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Science</h3>
+                <p>Discover the world through experiments and exploration.</p>
+            </div>
+            <div class="card">
+                <h3>Mathematics</h3>
+                <p>Build problem-solving and logical thinking skills.</p>
+            </div>
+            <div class="card">
+                <h3>Languages</h3>
+                <p>Develop communication and creative writing skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="events">
+        <h2>School Events</h2>
+        <p>From sports days to cultural celebrations, there is always something exciting happening!</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@evergreenschool.example</p>
+        <p>Location: Doha, Qatar</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Evergreen International School. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
